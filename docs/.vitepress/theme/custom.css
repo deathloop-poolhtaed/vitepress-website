@@ -1,0 +1,266 @@
+/* docs/.vitepress/theme/custom.css */
+
+/* 自定义CSS变量 */
+:root {
+  /* 主色调 */
+  --vp-c-brand: #3498db;
+  --vp-c-brand-light: #5dade2;
+  --vp-c-brand-dark: #2980b9;
+  --vp-c-brand-darker: #1f618d;
+  
+  /* 背景色 */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f8f9fa;
+  --vp-c-bg-elv: #ffffff;
+  
+  /* 文本色 */
+  --vp-c-text-1: #2c3e50;
+  --vp-c-text-2: #34495e;
+  --vp-c-text-3: #7f8c8d;
+  
+  /* 边框色 */
+  --vp-c-divider: #e1e8ed;
+  --vp-c-border: #c8d6e5;
+  
+  /* 代码块 */
+  --vp-code-bg: #f8f9fa;
+  --vp-code-color: #e74c3c;
+}
+
+/* 深色模式 */
+.dark {
+  --vp-c-bg: #1a1a1a;
+  --vp-c-bg-alt: #262626;
+  --vp-c-bg-elv: #202020;
+  
+  --vp-c-text-1: #ffffff;
+  --vp-c-text-2: #e0e0e0;
+  --vp-c-text-3: #a0a0a0;
+  
+  --vp-c-divider: #404040;
+  --vp-c-border: #484848;
+  
+  --vp-code-bg: #262626;
+}
+
+/* 首页样式定制 */
+.VPHome {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.VPHome .VPHero {
+  background: transparent;
+}
+
+.VPHome .VPHero .name {
+  background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.VPHome .VPHero .text {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.VPHome .VPHero .tagline {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 导航栏样式 */
+.VPNav {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.dark .VPNav {
+  background-color: rgba(26, 26, 26, 0.9);
+}
+
+/* 侧边栏样式 */
+.VPSidebar {
+  background-color: var(--vp-c-bg-alt);
+  border-right: 1px solid var(--vp-c-divider);
+}
+
+/* 内容区域样式 */
+.VPContent {
+  background-color: var(--vp-c-bg);
+}
+
+/* 代码块样式增强 */
+.vp-code-group {
+  margin: 16px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dark .vp-code-group {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* 表格样式 */
+.vp-doc table {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.vp-doc th {
+  background-color: var(--vp-c-brand);
+  color: white;
+  font-weight: 600;
+}
+
+.vp-doc tr:nth-child(even) {
+  background-color: var(--vp-c-bg-alt);
+}
+
+/* 按钮样式增强 */
+.VPButton {
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.VPButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 卡片样式 */
+.custom-card {
+  background: var(--vp-c-bg-alt);
+  border: 1px solid var(--vp-c-border);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 16px 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.custom-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--vp-c-brand);
+}
+
+.dark .custom-card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.dark .custom-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* 标签样式 */
+.custom-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: var(--vp-c-brand);
+  color: white;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 2px 4px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.custom-tag:hover {
+  background-color: var(--vp-c-brand-dark);
+  transform: scale(1.05);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .VPHome .VPHero .name {
+    font-size: 2rem;
+  }
+  
+  .VPHome .VPHero .text {
+    font-size: 1.2rem;
+  }
+  
+  .custom-card {
+    padding: 16px;
+    margin: 12px 0;
+  }
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--vp-c-bg-alt);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vp-c-brand);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vp-c-brand-dark);
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* 链接样式增强 */
+.vp-doc a {
+  color: var(--vp-c-brand);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.vp-doc a:hover {
+  border-bottom-color: var(--vp-c-brand);
+  color: var(--vp-c-brand-dark);
+}
+
+/* 引用块样式 */
+.vp-doc blockquote {
+  border-left: 4px solid var(--vp-c-brand);
+  background-color: var(--vp-c-bg-alt);
+  border-radius: 0 8px 8px 0;
+  padding: 16px 20px;
+  margin: 16px 0;
+  position: relative;
+}
+
+.vp-doc blockquote::before {
+  content: '"';
+  font-size: 4rem;
+  color: var(--vp-c-brand);
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  opacity: 0.3;
+}
+
+/* 页脚样式 */
+.VPFooter {
+  background-color: var(--vp-c-bg-alt);
+  border-top: 1px solid var(--vp-c-divider);
+  padding: 32px 0;
+}

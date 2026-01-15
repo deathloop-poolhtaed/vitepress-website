@@ -1,0 +1,23 @@
+{
+  "name": "hujikang-vitepress-site",
+  "version": "1.0.0",
+  "description": "胡纪康的个人网站 - 使用VitePress搭建",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "deploy": "npm run docs:build && gh-pages -d docs/.vitepress/dist"
+  },
+  "keywords": [
+    "vitepress",
+    "personal-website",
+    "blog",
+    "documentation"
+  ],
+  "author": "胡纪康 <hujikang@example.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vitepress": "^1.0.0"
+  }
+}
